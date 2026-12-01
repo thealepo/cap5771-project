@@ -4,16 +4,34 @@
 
 ## Directory layout
 
-- `data/raw/adult.data.txt`: input dataset.
-- `data/preprocessed/adult_cleaned.csv`: cleaned dataset used by the notebooks.
-- `src/preprocessing.py`: load, clean, and split the dataset.
-- `src/discretization.py`: equal-width, equal-depth, and 1-D k-means binning.
-- `src/models.py`: classifier definitions and hyperparameter grids.
-- `experiments/RQ1.ipynb`: holdout, repeated holdout, and 3-fold cross-validation comparisons for decision tree, k-NN, and random forest.
-- `experiments/RQ2.ipynb`: 10 feature representations and decision tree and k-NN comparisons.
-- `experiments/RQ3.ipynb`: classifier and baseline comparisons, metrics, timings, and plots.
-- `results/tables/`: saved RQ1 and RQ2 CSV tables.
-- `results/figures/`: saved RQ2 and RQ3 plots.
+```text
+cap5771-project/
+├── README.md
+├── requirements.txt
+├── data/
+│   ├── raw/
+│   │   └── adult.data.txt             # Input dataset
+│   └── preprocessed/
+│       └── adult_cleaned.csv          # Cleaned dataset
+├── docs/
+│   ├── project instructions (2).pdf  # Project instructions
+│   └── CAP5771_Project_Part1.pdf     # Part I report
+├── src/
+│   ├── preprocessing.py              # Data loading, cleaning, and splitting
+│   ├── discretization.py             # Equal-width, equal-depth, and 1-D k-means binning
+│   └── models.py                     # Classifiers and hyperparameter grids
+├── experiments/
+│   ├── RQ1.ipynb                     # Model-selection strategies
+│   ├── RQ2.ipynb                     # Discretization comparisons
+│   └── RQ3.ipynb                     # Classifiers, baselines, metrics, and runtime
+└── results/
+    ├── tables/
+    │   ├── RQ1/                      # Hyperparameter results
+    │   └── RQ2/                      # F1 scores and bin ranges
+    └── figures/
+        ├── RQ2/                      # Test F1 versus number of bins
+        └── RQ3/                      # Model comparisons and timing plots
+```
 
 ## Setup and inputs
 
