@@ -1,6 +1,6 @@
 # CAP5771 Data Mining Project
 
-`Alex E. Sanchez, Andres Acosta, Parker J. Esco`
+`Andres Acosta, Parker J. Esco, Alex E. Sanchez`
 
 ## Directory layout
 
