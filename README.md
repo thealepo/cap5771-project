@@ -14,7 +14,7 @@ cap5771-project/
 │   └── preprocessed/
 │       └── adult_cleaned.csv          # Cleaned dataset
 ├── docs/
-│   ├── project instructions (2).pdf  # Project instructions
+│   ├── Project_Instructions.pdf      # Project instructions
 │   └── CAP5771_Project_Part1.pdf     # Part I report
 ├── src/
 │   ├── preprocessing.py              # Data loading, cleaning, and splitting
@@ -27,7 +27,8 @@ cap5771-project/
 └── results/
     ├── tables/
     │   ├── RQ1/                      # Hyperparameter results
-    │   └── RQ2/                      # F1 scores and bin ranges
+    │   ├── RQ2/                      # F1 scores and bin ranges
+    │   └── RQ3/                      # Test-set performance metrics
     └── figures/
         ├── RQ2/                      # Test F1 versus number of bins
         └── RQ3/                      # Model comparisons and timing plots
@@ -60,4 +61,4 @@ cd experiments
 jupyter lab
 ```
 
-RQ1 and RQ2 save tables under `results/tables/RQ1/` and `results/tables/RQ2/`; RQ2 also saves `results/figures/RQ2/rq2_test_f1_vs_bins.png`. RQ3 saves plots under `results/figures/RQ3/`. The notebooks also display tables and metrics inline.
+RQ1 and RQ2 save tables under `results/tables/RQ1/` and `results/tables/RQ2/`; RQ2 also saves `results/figures/RQ2/rq2_test_f1_vs_bins.png`. RQ3 saves tables under `results/tables/RQ3/` and plots under `results/figures/RQ3/`. The notebooks also display tables and metrics inline.
